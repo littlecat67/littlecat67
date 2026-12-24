@@ -2,8 +2,8 @@
 
 住在 Discord 裡的一隻小貓。平常喝喝茶聊天、放音樂、管秩序，偶爾搞點事一下。
 
-- 開發者：**command_cat**
-- 官網：[cmdcat.com](https://cmdcat.com)
+- 開發者：[littlecommandcat](https://github.com/littlecommandcat)
+- 官網：[bot.cmdcat.com](https://bot.cmdcat.com)
 - 支援伺服器：[加入這裡](https://discord.gg/2hMVBxuBrQ)
 
 ## 我在做什麼
